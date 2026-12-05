@@ -1,0 +1,32 @@
+{
+  "asset": "alice_coelho",
+  "checkpoint": "foto04-correntes-20261205",
+  "reference": "Assets/Characters/alice_coelho/References/ChatGPT Image 7 de jun. de 2026, 13_26_40 (4).png",
+  "files": {
+    "blend": {
+      "name": "Coelho_gargantilha_correntes_e_gotas_Foto04_REVISAO.blend",
+      "sha256": "58a79cc71fcd27e027680d90e0554de39bb3e46e31afb0a369379f46ad6b91c6",
+      "bytes": 1127326499,
+      "path": "Blender/Work/alice_coelho/tripo_h31_budget55_v001/coelho_vestido_animado_v4753/Coelho_gargantilha_correntes_e_gotas_Foto04_REVISAO.blend"
+    },
+    "glb": {
+      "name": "Coelho_vestida_correntes_duas_gotas_Foto04_REVISAO.glb",
+      "sha256": "aca70e9d2d89eef4f153843897dfd1ad12fea368222ca35820f583f5e4de449e",
+      "bytes": 1036482220,
+      "path": "Blender/Work/alice_coelho/tripo_h31_budget55_v001/coelho_vestido_animado_v4753/Coelho_vestida_correntes_duas_gotas_Foto04_REVISAO.glb"
+    },
+    "fbx": {
+      "name": "Coelho_vestida_correntes_duas_gotas_Foto04_REVISAO.fbx",
+      "sha256": "130b0f6cc4dce8d90c6c3453e3e97c01d7e9c9049dd680af156ec72ac3da1704",
+      "bytes": 1312701052,
+      "path": "Blender/Work/alice_coelho/tripo_h31_budget55_v001/coelho_vestido_animado_v4753/Coelho_vestida_correntes_duas_gotas_Foto04_REVISAO.fbx"
+    }
+  },
+  "evidence": [
+    "Coelho_gargantilha_e_correntes_com_corpo_em_movimento.json",
+    "Coelho_correntes_duas_gotas_glb_20poses.json",
+    "Coelho_duas_gotas_FBX_reimportacao_quatro_acoes.json"
+  ],
+  "release": "https://github.com/programador-powershell/project-alice-game/releases/tag/coelho-foto04-correntes-20261205",
+  "productionComplete": false
+}

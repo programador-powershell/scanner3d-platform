@@ -1,0 +1,32 @@
+{
+  "meshes": 542,
+  "rigs": [
+    504
+  ],
+  "ears": "Coelho | Orelhas de cetim originais",
+  "hair": "Coelho | Fios individuais da base | Foto 01",
+  "motion": {
+    "Walk": {
+      "movingBoneChannels": 2103,
+      "movingHairChannels": 9,
+      "movingClothChannels": 5561
+    },
+    "Run": {
+      "movingBoneChannels": 2084,
+      "movingHairChannels": 6,
+      "movingClothChannels": 5419
+    },
+    "Jump": {
+      "movingBoneChannels": 2021,
+      "movingHairChannels": 8,
+      "movingClothChannels": 2364
+    },
+    "Attack": {
+      "movingBoneChannels": 151,
+      "movingHairChannels": 9,
+      "movingClothChannels": 125
+    }
+  },
+  "textureCount": 73,
+  "size": 1312701052
+}
